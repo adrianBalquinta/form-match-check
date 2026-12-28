@@ -58,10 +58,12 @@ The [report checks](../tests/report-check.php) cover missing and repeated IDs, t
 
 ## Packaging a release
 
-From the source root, check the PHP syntax of any file you changed, for example `php -l src/FormReport.php`. After reviewing and committing your changes, run the following command with an unused output filename. Git packages the committed files at `HEAD`.
+The `v0.1.0` installer includes the six tested runtime files plus [LICENSE](../LICENSE) and [NOTICE.txt](../NOTICE.txt). The two text files were added after tagging. The original six files match the tested installer byte for byte. The license fields in the plugin header on `main` were added after the tag.
+
+For a new local test build, check the PHP syntax of any file you changed, for example `php -l form-match-check.php`. Commit the reviewed changes first. From the repository root, choose an unused output filename and package the committed files at `HEAD`.
 
 ```sh
-git archive --format=zip --prefix=form-match-check/ -o "$HOME/form-match-check-0.1.0.zip" HEAD -- form-match-check.php src/FormMatchAnalyzer.php src/FormTagReader.php src/FormReport.php assets/report.css assets/report.js
+git archive --format=zip --prefix=form-match-check/ -o "$HOME/form-match-check-local.zip" HEAD -- form-match-check.php src/FormMatchAnalyzer.php src/FormTagReader.php src/FormReport.php assets/report.css assets/report.js LICENSE NOTICE.txt
 ```
 
-The archive should contain six files under one `form-match-check/` directory. Install it on a separate local site to check the exact package you intend to distribute.
+Check for six runtime files and both license files under one `form-match-check/` directory. Install the ZIP on a separate local site to check the exact package you intend to distribute.

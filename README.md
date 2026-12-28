@@ -12,7 +12,7 @@ Form Match Check adds **Check forms** to the WordPress Pages list. It counts how
 
 Use WordPress 7.1+, PHP 8.3+ and Contact Form 7 on a test site on your computer. WordPress must identify the site as `local`. On staging or production, the plugin can appear active while **Check forms** stays unavailable.
 
-1. Upload the six-file plugin ZIP through **Plugins → Add Plugin → Upload Plugin** and activate it.
+1. Upload `form-match-check-v0.1.0.zip` from the GitHub release through **Plugins → Add Plugin → Upload Plugin** and activate it.
 2. In **Contact → Contact Forms**, save two sample forms named **Support** and **Request a Quote**. Keep the default fields and leave them blank.
 3. On one page, paste each form’s shortcode into its own **Shortcode** block, Support first. In Support, add a space and `html_id="support-request"` before the closing `]`. Publish.
 4. As an administrator who can edit the page, choose **Pages → All Pages → Check forms**. Row 2 should say **Missing ID**.
@@ -37,3 +37,9 @@ The demo ran on Linux with WordPress 7.2, Contact Form 7 6.2.6 and the Ipsum 1.0
 See the [matching logic](src/FormMatchAnalyzer.php), [before-and-after test](tests/FormMatchAnalyzerTest.php) and [optional developer notes](docs/verification.md) for test results, commands and packaging.
 
 Version 0.1.0 · Adrian Balquinta
+
+## License
+
+Copyright © 2026 Adrian Balquinta. The plugin code and tests, including the code at tag `v0.1.0` and in its installer, are licensed under the [GNU General Public License](LICENSE), version 2 or any later version (`GPL-2.0-or-later`).
+
+The [license notice](NOTICE.txt) also ships with the installer. The separate walkthrough video is outside this software license.

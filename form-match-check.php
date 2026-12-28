@@ -5,6 +5,8 @@
  * Version: 0.1.0
  * Requires at least: 7.1
  * Requires PHP: 8.3
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Text Domain: form-match-check
  *
  * @package FormMatchCheck
