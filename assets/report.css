@@ -1,0 +1,176 @@
+/* Restrict every rule to the authorized report. The original forms keep their theme styles. */
+#fmc-report {
+	box-sizing: border-box;
+	margin-block: 1.5rem;
+	padding: clamp(12px, 3vw, 24px);
+	border: 1px solid #c9d5df;
+	border-block-start: 4px solid #126654;
+	border-radius: 8px;
+	background: #fff;
+	color: #192f40;
+	font: 400 16px/1.5 system-ui, sans-serif;
+	overflow-wrap: anywhere;
+}
+
+#fmc-report .fmc-heading {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 6px;
+	color: #40586b;
+	font-size: 14px;
+}
+
+#fmc-report h2,
+#fmc-report h3 {
+	margin: 0;
+	color: #192f40;
+	font: 700 22px/1.25 system-ui, sans-serif;
+	letter-spacing: normal;
+}
+
+#fmc-report h3 {
+	font-size: 16px;
+}
+
+#fmc-report p,
+#fmc-report ol {
+	margin: 12px 0 0;
+}
+
+#fmc-report table {
+	width: 100%;
+	margin: 18px 0 0;
+	border-collapse: collapse;
+	color: inherit;
+	font-size: 15px;
+	text-align: start;
+}
+
+#fmc-report caption {
+	padding-block-end: 6px;
+	color: #40586b;
+	font-size: 14px;
+	text-align: start;
+}
+
+#fmc-report th,
+#fmc-report td {
+	padding: 8px;
+	border: 0;
+	border-block-end: 1px solid #d8e1e8;
+	text-align: start;
+	vertical-align: top;
+}
+
+#fmc-report thead {
+	background: #edf3f7;
+	overflow-wrap: normal;
+}
+
+#fmc-report code {
+	padding: 0;
+	background: none;
+	color: #143f64;
+	font: 500 0.93em/1.5 ui-monospace, Consolas, monospace;
+	white-space: normal;
+	user-select: all;
+}
+
+#fmc-report .fmc-steps code {
+	display: inline-block;
+	max-width: 100%;
+	font-size: 0.875em;
+	font-weight: 600;
+}
+
+#fmc-report .fmc-warning {
+	color: #933708;
+}
+
+#fmc-report .fmc-steps,
+#fmc-report .fmc-success {
+	margin-block-start: 16px;
+	padding: 14px 16px;
+	border-radius: 5px;
+	background: #edf5fa;
+}
+
+#fmc-report .fmc-success {
+	background: #e7f6ef;
+	color: #135541;
+	font-weight: 600;
+}
+
+#fmc-report ol {
+	padding-inline-start: 1.4em;
+	margin-block-start: 6px;
+}
+
+#fmc-report li + li {
+	margin-block-start: 6px;
+}
+
+#fmc-report .fmc-scope,
+#fmc-report .fmc-verify,
+#fmc-report [role="status"] {
+	color: #40586b;
+	font-size: 14px;
+}
+
+#fmc-report .fmc-copy[hidden] {
+	display: none;
+}
+
+#fmc-report .fmc-copy {
+	display: block;
+	margin-block-start: 4px;
+	padding: 4px 9px;
+	border: 1px solid #8ba6b9;
+	border-radius: 4px;
+	background: #fff;
+	color: #164873;
+	font: 600 14px/1.4 system-ui, sans-serif;
+	cursor: pointer;
+}
+
+#fmc-report .fmc-copy:hover {
+	background: #edf5fa;
+}
+
+#fmc-report .fmc-copy:focus-visible {
+	outline: 2px solid #164873;
+	outline-offset: 2px;
+}
+
+@media (max-width: 540px) {
+	#fmc-report table {
+		font-size: 14px;
+	}
+
+	#fmc-report th,
+	#fmc-report td {
+		padding: 6px 3px;
+	}
+
+	#fmc-report .fmc-copy {
+		padding-inline: 4px;
+		white-space: nowrap;
+	}
+
+	#fmc-report .fmc-steps {
+		padding: 10px;
+	}
+}
+
+@media (max-width: 360px) {
+	#fmc-report {
+		padding-inline: 8px;
+	}
+
+	#fmc-report table,
+	#fmc-report .fmc-copy {
+		font-size: 13px;
+	}
+}

@@ -1,0 +1,30 @@
+# Machine-specific settings and credentials
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+auth.json
+*.key
+*.pem
+*.log
+
+# WordPress and database copies
+wp-config.php
+/wp-admin/
+/wp-includes/
+/wp-content/
+*.sql
+*.sql.gz
+*.sqlite*
+
+# Development dependencies, test output and packages
+/vendor/
+/node_modules/
+/.phpunit.cache/
+/.phpunit.result.cache
+/phpunit.xml
+/coverage/
+/dist/
+*.zip
